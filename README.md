@@ -2,6 +2,7 @@
 
 **Mobile & Full-Stack Software Developer** building fast, privacy-first Android apps and practical business software.
 
+- 🌐 Portfolio: **[khim1999.github.io](https://khim1999.github.io)**
 - 📱 Creator of **PDFix** — an all-in-one on-device PDF toolkit & document scanner for Android
 - 🛠️ Focused on clean UI/UX, offline-first performance, and scalable mobile/web systems
 - 💼 Open to freelance projects, custom business systems, and app collaborations
@@ -38,5 +39,5 @@
 
 ### 📫 Let's Connect
 
-- 💼 Available for **Android App Development** & **Custom Web/Business Systems**
-- 🌐 GitHub: [@khim1999](https://github.com/khim1999)
+[![Portfolio](https://img.shields.io/badge/Portfolio-khim1999.github.io-2F5BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khim1999.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-@khim1999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khim1999)
